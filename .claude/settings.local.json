@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(code:*)",
+      "Bash(export:*)",
+      "Bash(cp:*)",
+      "Bash(do cp:*)",
+      "Bash(setx PATH:*)",
+      "Bash(\"/c/Program:*)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
